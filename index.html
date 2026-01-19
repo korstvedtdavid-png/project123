@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Min GitHub Pages-side</title>
+    <meta name="description" content="Moderne nettside klar for GitHub Pages." />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="#home" aria-label="Gå til topp">
+          <span class="brand-dot"></span>
+          <span>MySite</span>
+        </a>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Åpne meny" aria-expanded="false">
+          ☰
+        </button>
+
+        <div class="nav-links" id="navLinks">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+
+          <button class="mode-btn" id="modeBtn" type="button" aria-label="Bytt tema">
+            🌙
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <p class="badge">GitHub Pages-ready</p>
+            <h1>En moderne nettside du kan publisere på 2 minutter.</h1>
+            <p class="lead">
+              Enkel, clean og responsiv. Inkluderer smooth scrolling, dark mode og kontakt-skjema.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#contact">Kontakt meg</a>
+              <a class="btn btn-secondary" href="#services">Se tjenester</a>
+            </div>
+
+            <div class="stats">
+              <div class="stat">
+                <div class="stat-number">⚡</div>
+                <div class="stat-label">Rask</div>
+              </div>
+              <div class="stat">
+                <div class="stat-number">🧠</div>
+                <div class="stat-label">Enkel</div>
+              </div>
+              <div class="stat">
+                <div class="stat-number">🎯</div>
+                <div class="stat-label">Proff</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-card">
+            <div class="glass-card">
+              <h3>Mini-demo</h3>
+              <p>Dette kortet har “glass look” og subtle animasjoner.</p>
+              <ul class="checklist">
+                <li>✅ Dark mode</li>
+                <li>✅ Back to top</li>
+                <li>✅ Validering</li>
+              </ul>
+              <div class="pulse"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section class="section" id="services">
+        <div class="container">
+          <div class="section-head">
+            <h2>Services</h2>
+            <p>Tre enkle kort du kan tilpasse til hva som helst.</p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <div class="icon">🚀</div>
+              <h3>Rask levering</h3>
+              <p>Minimal kode, maksimal effekt. Perfekt for GitHub Pages.</p>
+            </article>
+
+            <article class="card">
+              <div class="icon">🎨</div>
+              <h3>Design som føles dyrt</h3>
+              <p>Premium vibe med fine overganger og moderne typografi.</p>
+            </article>
+
+            <article class="card">
+              <div class="icon">🛠️</div>
+              <h3>Enkelt å endre</h3>
+              <p>Alt er kommentert og strukturert. Bytt tekst på 1 minutt.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="section alt" id="about">
+        <div class="container about-grid">
+          <div class="about-text">
+            <h2>About</h2>
+            <p>
+              Dette er en ferdig mal du kan bruke som portfolio, bedriftsside, eller en landing page.
+              Du kan legge til egne bilder og tekst, og publisere gratis via GitHub Pages.
+            </p>
+
+            <p>
+              Den er laget for å fungere uten frameworks — bare ren HTML, CSS og JS. Stabilt. Klassisk.
+              Sånn man alltid har gjort det, bare med 2026-look.
+            </p>
+
+            <div class="pill-row">
+              <span class="pill">Responsive</span>
+              <span class="pill">Minimal</span>
+              <span class="pill">Dark mode</span>
+              <span class="pill">Vanilla JS</span>
+            </div>
+          </div>
+
+          <div class="about-media">
+            <div class="image-placeholder" aria-label="Bildeplassholder">
+              <span>Legg inn bilde her</span>
+              <small>assets/your-image.jpg</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section class="section" id="testimonials">
+        <div class="container">
+          <div class="section-head">
+            <h2>Testimonials</h2>
+            <p>Dette kan være kunder, kolleger eller “case quotes”.</p>
+          </div>
+
+          <div class="quotes">
+            <figure class="quote">
+              <blockquote>
+                “Denne siden er så enkel at jeg faktisk fikk den ut på GitHub Pages uten å bli gal.”
+              </blockquote>
+              <figcaption>— En fornøyd person</figcaption>
+            </figure>
+
+            <figure class="quote">
+              <blockquote>
+                “Clean design, smooth scroll og dark mode… dette er jo alt man trenger.”
+              </blockquote>
+              <figcaption>— En annen fornøyd person</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section alt" id="contact">
+        <div class="container contact-grid">
+          <div>
+            <h2>Contact</h2>
+            <p>
+              Send meg en melding. Skjemaet validerer og gir deg beskjed om noe mangler.
+            </p>
+
+            <div class="contact-box">
+              <p><strong>E-post:</strong> dinmail@eksempel.no</p>
+              <p><strong>Sted:</strong> Norge</p>
+              <p><strong>Status:</strong> Tilgjengelig</p>
+            </div>
+          </div>
+
+          <form class="form" id="contactForm" novalidate>
+            <label>
+              Navn
+              <input type="text" name="name" id="name" placeholder="Ditt navn" />
+            </label>
+
+            <label>
+              E-post
+              <input type="email" name="email" id="email" placeholder="navn@epost.no" />
+            </label>
+
+            <label>
+              Melding
+              <textarea name="message" id="message" rows="5" placeholder="Hva kan jeg hjelpe med?"></textarea>
+            </label>
+
+            <button class="btn btn-primary" type="submit">Send</button>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-row">
+        <p>© <span id="year"></span> MySite. All rights reserved.</p>
+
+        <div class="social">
+          <a href="#" aria-label="GitHub">GitHub</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          <a href="#" aria-label="Instagram">Instagram</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button class="back-to-top" id="backToTop" aria-label="Til toppen">↑</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
